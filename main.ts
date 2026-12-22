@@ -3,20 +3,20 @@
 // It gathers the entry's pieces from beside this file and lays them out in
 // the output directory the grader reads: the playable game under game/, the
 // screenshots under screenshots/, and a dossier.json that summarises both,
-// written by make.fun's own library so the scorer can check it byte for byte.
+// written by the competition's own library so the scorer can check it byte for byte.
 //
 // Run it locally with:
-//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-// In the grader, MAKEFUN_OUTPUT_DIR is unset and /output is used instead.
+//   mkdir -p out && entrykit_OUTPUT_DIR=out node main.ts
+// In the grader, entrykit_OUTPUT_DIR is unset and /output is used instead.
 // The run is deterministic: the same repository always writes the same bytes.
 
 import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildDossier } from './vendor/makefun-game.ts';
+import { buildDossier } from './vendor/entry-game.ts';
 
 const repoRoot = fileURLToPath(new URL('.', import.meta.url));
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const outDir = process.env.entrykit_OUTPUT_DIR ?? '/output';
 
 // Start from a clean slate so a stale file from an earlier run can never
 // leak into this one.

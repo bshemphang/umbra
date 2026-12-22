@@ -1,13 +1,9 @@
 # Umbra
 
-[![make.fun · best-stealth-game-20261121-1759](https://make.fun/badge/best-stealth-game-20261121-1759.svg)](https://make.fun/bounty/best-stealth-game-20261121-1759?utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261121-1759)
-[![rank](https://make.fun/badge/best-stealth-game-20261121-1759/bshemphang/umbra/rank.svg)](https://make.fun/bounty/best-stealth-game-20261121-1759/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261121-1759)
-[![reward](https://make.fun/badge/best-stealth-game-20261121-1759/bshemphang/umbra/reward.svg)](https://make.fun/bounty/best-stealth-game-20261121-1759?utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261121-1759)
-
 A top-down stealth game that runs entirely offline in a desktop browser.
 You are Wren, a shadow-thief in the moonlit Lantern Archive. Slip past the
 lantern wardens, lift the Ember Codex, and reach the green exit door unseen.
-Built for the [make.fun bounty](https://make.fun/bounty/best-stealth-game-20261121-1759).
+Built for the competition bounty.
 
 ## How to play
 
@@ -48,8 +44,8 @@ canvas and all sound is synthesised; everything is original.
 ## Hand-in
 
 `main.ts` (Node 22, standard library only) copies `game/` and
-`screenshots/` to `/output` (or `$MAKEFUN_OUTPUT_DIR`) and writes
-`/output/dossier.json` with `vendor/makefun-game.ts`.
+`screenshots/` to `/output` (or `$entrykit_OUTPUT_DIR`) and writes
+`/output/dossier.json` with `vendor/entry-game.ts`.
 
-Built for the make.fun competition "Make the best stealth game"
+Built for the competition "Make the best stealth game"
 (`best-stealth-game-20261121-1759`).
